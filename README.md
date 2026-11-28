@@ -12,7 +12,7 @@ A collection of reusable Agent Skills for Codex, Antigravity, Claude Code, Curso
 | `vocab-story-generator` | 灵活解析不同软件导出的英文单词、短语和短句，排除历史已用条目后续写格式统一的情境助记文章。 |
 | `cantonese-vocab-story-generator` | 把粤语词语、短语和短句转化为现代香港口语故事，并支持历史去重、增量续写与完整覆盖核验。 |
 | `design-library` | 从内置网站案例、截图和实测样式中选择设计参考，支持离线使用、按任务检索和按需扩库。 |
-| `product-ui-craft` | 桌面软件与 Web 产品界面工艺及跨平台交互规范：融合去 AI 味视觉底线、数据可视化减负、Windows/macOS 原生交互惯例与五维 UX 审查。 |
+| `app-ux-guidelines` | 跨平台应用交互规范与界面工艺底线：融合 Windows/macOS 原生交互惯例、去 AI 味视觉底线、数据可视化减负与五维 UX 审查。 |
 | `deeper` | 在执行或重写任务提示前，通过四步专业纵深分析（顶尖从业者隐含做法、最原始一手材料、具体方法与工具、独立客观验收标准）将任务做深并输出高标准执行提示。 |
 | `render-to-ui` | 视觉锚定式迭代界面设计法：通过多方向概念生图、图生图材质与比例双升维、多模态看图编码、7 项实机交互工艺深审与生产对接，落地高辨识度前端与桌面界面。 |
 
@@ -33,7 +33,7 @@ agent-skills/
     │   ├── library/
     │   ├── references/
     │   └── scripts/
-    ├── product-ui-craft/
+    ├── app-ux-guidelines/
     │   ├── SKILL.md
     │   └── references/
     ├── deeper/

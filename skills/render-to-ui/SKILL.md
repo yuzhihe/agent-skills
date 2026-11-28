@@ -115,5 +115,5 @@ metadata:
 | 协作 Skill | 来源 | 协作环节 | 借用能力 | 未安装时的基础兜底 |
 | :--- | :--- | :--- | :--- | :--- |
 | `deeper` | 同仓库（`skills/deeper`） | Stage 0 定界、Stage 2 返修诊断、Stage 4 复盘前 | 四步纵深分析：追问顶尖从业者隐含动作、锚定一手运行态证据、设立独立客观验收标准 | 自行在开工前列出“一手依据、关键隐性工艺、客观退出条件”三项检查 |
-| `product-ui-craft` | 同仓库（`skills/product-ui-craft`） | Stage 0–2 信息架构、Stage 4–5 交互验收 | 界面模式分流（Operate / Read / Persuade）、桌面原生人机交互惯例、五维 UX 审查清单 | 遵循“高频操作直觉优先、破坏性操作二次确认、不裸露底层技术格式、兼顾无障碍对比度”基本底线 |
+| `app-ux-guidelines` | 同仓库（`skills/app-ux-guidelines`） | Stage 0–2 信息架构、Stage 4–5 交互验收 | 界面模式分流（Operate / Read / Persuade）、桌面原生人机交互惯例、五维 UX 审查清单 | 遵循“高频操作直觉优先、破坏性操作二次确认、不裸露底层技术格式、兼顾无障碍对比度”基本底线 |
 | `gemini-frontend-design` | 可选外部增强（[google-gemini/demolab](https://github.com/google-gemini/demolab)，Apache-2.0） | 仅做 Web 展示页 / 营销页 / 编辑类站点时（Stage 1 / 3） | 补强 Web 首屏构图、展示型排版与直白文案工艺；桌面工具与常规工作台不装完全不影响核心流程 | 保证概念稿配色与构图明显分化、正文字号控制在 3–4 档内、过渡时长 `140–240ms` 且兼容减弱动态效果 |
