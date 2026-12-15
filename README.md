@@ -15,7 +15,7 @@ A collection of reusable Agent Skills for Codex, Antigravity, Claude Code, Curso
 | `app-ux-guidelines` | 跨平台应用交互规范与界面工艺底线：融合 Windows/macOS 原生交互惯例、去 AI 味视觉底线、数据可视化减负与五维 UX 审查。 |
 | `deeper` | 在执行或重写任务提示前，通过四步专业纵深分析（顶尖从业者隐含做法、最原始一手材料、具体方法与工具、独立客观验收标准）将任务做深并输出高标准执行提示。 |
 | `render-to-ui` | 视觉锚定式迭代界面设计法：通过多方向概念生图、图生图材质与比例双升维、多模态看图编码、7 项实机交互工艺深审与生产对接，落地高辨识度前端与桌面界面。 |
-| `handofff` | 将项目整理或刷新为极简的跨 Agent 通用交接结构（`AGENTS.md`、`项目进度.md`、`tools/`），方便在 Codex、OpenCode、Antigravity 等工具间无缝接续。 |
+| `handofff` | 默认只读接手项目。显式初始化或刷新交接资料，保留日常进度自动更新约定。 |
 
 ## Repository structure
 
